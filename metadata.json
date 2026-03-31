@@ -1,0 +1,5 @@
+{
+  "name": "NutriAI - Minimal Nutrition Calculator",
+  "description": "Estimate calories and nutritional values of your food using AI.",
+  "requestFramePermissions": []
+}
